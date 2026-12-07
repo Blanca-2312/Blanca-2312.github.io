@@ -5,7 +5,7 @@
 
 body {
   background-color: #f8e6b9;
-  color: #f1b2f1;
+  color: #333333;
   font-family: "Source Sans 3", Arial, sans-serif;
   font-size: 18px;
   margin: 0px;
@@ -14,7 +14,7 @@ body {
 h1,
 h2,
 h3 {
-  color: #f1a38b;
+  color: #874536;
   font-family: "Cormorant Garamond", Georgia, serif;
 }
 
@@ -32,7 +32,7 @@ h3 {
 }
 
 a {
-  color: #6d2f1e;
+  color: #60345B;
   text-decoration: underline;
 }
 
@@ -86,7 +86,7 @@ nav a {
 }
 
 nav a:hover {
-  color: #ffffff;
+  color: #FFFFFF;
   text-decoration: underline;
 }
 
